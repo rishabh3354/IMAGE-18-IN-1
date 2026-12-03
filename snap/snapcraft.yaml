@@ -1,6 +1,6 @@
 name: img-18-in-1
 base: core22
-version: '2026.11.19'
+version: '2026.12.3'
 title: Image 18-in-1 - Image Editor & Converter
 summary: Compress, resize, convert, remove backgrounds and edit photos - offline
 description: |
@@ -38,12 +38,12 @@ description: |
   - Private: works offline, no uploads, no sign-up and no e-mail needed
   - The AI models come with the app - nothing to download, nothing sent to a server
   - No watermarks on your images
-  - 20 languages, light and dark themes, touchscreen support
+  - 18 languages, light and dark themes, touchscreen support
   - Free plan: compress, resize, crop, convert and the other everyday tools are unlimited, with 3 AI runs a day. PRO: no limits, one-time payment, no subscription
 website: https://warlordsoftwares.com/apps/linux-apps/
 contact: https://warlordsoftwares.com/contact-us/
 issues: https://github.com/rishabh3354/IMAGE-18-IN-1/issues
-donation: https://paypal.me/TechRishabh/10
+donation: https://www.paypal.com/paypalme/rishabh3354/5
 license: Proprietary
 grade: stable
 confinement: strict
